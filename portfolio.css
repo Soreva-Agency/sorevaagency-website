@@ -54,3 +54,8 @@
 @media(max-width:760px){.pf-grid,.pf-two {grid-template-columns:1fr}.pf-grid {gap:28px}.pf-two {gap:34px}#portfolio {padding:60px 0}.pf-section {padding:54px 0}.pf-hero {padding:110px 0 44px}.pf-gallery {gap:12px}.pf-banner {max-height:480px}.pf-case .pf-lead {font-size:17px}}
 @media(max-width:560px){.pf-gallery {grid-template-columns:1fr;max-width:370px;margin-inline:auto;gap:28px}.pf-story-gallery {max-width:310px}.pf-case h1 {font-size:42px}.pf-card img {aspect-ratio:4/3}.pf-note {font-size:13px}.pf-hero .pf-breadcrumb {margin-bottom:20px}}
 @media(prefers-reduced-motion:reduce){.pf-card img{transition:none}.pf-card-image:hover img{transform:none}}
+
+.pf-collection > .eyebrow,
+.pf-collection-details > summary > strong {
+    color: #594325;
+}
